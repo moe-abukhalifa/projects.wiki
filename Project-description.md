@@ -1,6 +1,4 @@
-## 
-***
-Introduction to the project
+### Introduction to the project
 
 The Integrated System & Circuit Design 'ISCD' Master course's project has a duration of 3 semesters 
 covers all aspects of the analogue circuit design, full-custom layout, digital circuit design and 
