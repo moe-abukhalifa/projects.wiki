@@ -2,7 +2,23 @@
 
 This 10bit-iADC project is a part of the master degree I obtained in July/2019, on a span of three semesters.  
 
-Take a look at the [project description](https://github.com/moe-abukhalifa/iADC/wiki/Project-description) and team onboard for this project. 
+### Introduction to the project
+
+The Integrated System & Circuit Design 'ISCD' Master course's project has a duration of 3 semesters 
+covers all aspects of the analogue circuit design, full-custom layout, digital circuit design and 
+implementation and lab evaluation of an integrated circuit.
+
+It not only provides practical experience, but also soft skills like project planning, teamwork,
+technical documentation and presentation skills.
+
+The topic of the ISCD project is a dual-slope integrating Analog-to-Digital converter. The semesters 
+session "Introduction to the Project" mainly covers the concept work and analogue circuit design of
+all necessary circuit blocks for the integrating ADC (IADC).
+
+
+### The team onboard: 
+Group 3 (Moh'd Abu Khalifa & Ram Ratnaker Reddy Bodha) was the group I worked with during the span 
+of the project.
 
 Test chip specification, project tasks and general setup can be found [here](https://github.com/moe-abukhalifa/iADC/blob/0c20fe30bb35f377bac19508d0e8edbe1d0bdfc1/Proj_IADC_intro.pdf)
 
