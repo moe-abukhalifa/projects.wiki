@@ -17,7 +17,7 @@ all necessary circuit blocks for the integrating ADC (IADC).
 
 
 ### The team onboard: 
-Group 3 (Moh'd Abu Khalifa & Ram Ratnaker Reddy Bodha) was the group I worked with during the span 
+Moh'd Abu Khalifa & Ram Ratnaker Reddy Bodha was the group I worked with during the span 
 of the project.
 
 Test chip specification, project tasks and general setup can be found [here](https://github.com/moe-abukhalifa/iADC/blob/0c20fe30bb35f377bac19508d0e8edbe1d0bdfc1/Proj_IADC_intro.pdf)
@@ -46,3 +46,7 @@ The test bench was structured to first reset the [iADC](https://github.com/moe-a
 
 Once the circuit achieves the target, we decided to run **Monte-Carlo simulations** to ensure the stability of the design against the process, supply, and temperature variations.
  
+## Semester II
+While the second course of lecture on Analog design taught us very important techniques to reduce noise and offset cancellation on the ADC, there was little time to adapt and change the design, therefore, we started designing the digital control unit in order to meet the deadlines and stay on the time plan. 
+
+### Digital Front End 
