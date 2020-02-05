@@ -13,10 +13,14 @@ The plan is based on a timing diagram of the control signals and finite-state ma
  
 ### Analog Design
 In conjunction with Analog-design and Circuit-design lectures, we divided the project tasks of the analogue part of the iADC into two main parts as follows:
-1. Mr. Ratnakar tasks:
+1. Mr Ratnakar tasks:
 * Integrator
 * Switches
 * Current reference circuitry  
 2. My own tasks:
 * [comparator](https://drive.google.com/file/d/16v4_eBu8lbGhiPOVA55x_IL39iwy_2eS/view?usp=sharing)
 * Test interface
+
+To apply the verification plan, a test bench was developed using **Cadence EDA tool/Virtuoso** alongside with the schematic of each individual circuit (Integrator, comparator, switches and current source). 
+
+The test bench was structured to first reset the iADC then apply several reasonable inputs within the specified range and other extreme cases such as MAX input, Zero input, above max input to observe the behaviour and verify that the design achieves the target goal of _10-bit, 40 Mhz frequency, current consumption, INL and DNL. _
