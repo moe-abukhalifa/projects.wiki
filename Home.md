@@ -12,11 +12,11 @@ Once the concept is realised the next was to prepare a [verification plan](https
 The plan is based on a timing diagram of the control signals and finite-state machine (FSM) 
  
 ### Analog Design
-In conjunction with Analog-design lectures and Circuit-design, we divided the tasks of the analogue part of the iADC into two main parts as follows:
+In conjunction with Analog-design and Circuit-design lectures, we divided the project tasks of the analogue part of the iADC into two main parts as follows:
 1. Mr. Ratnakar tasks:
 * Integrator
 * Switches
 * Current reference circuitry  
 2. My own tasks:
-* Comparator 
+* [comparator](https://drive.google.com/file/d/16v4_eBu8lbGhiPOVA55x_IL39iwy_2eS/view?usp=sharing)
 * Test interface
