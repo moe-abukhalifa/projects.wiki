@@ -1,4 +1,4 @@
-# Welcome to the [iADC](https://github.com/moe-abukhalifa/iADC/blob/master/iADC.PNG)wiki!
+# Welcome to the [iADC](https://github.com/moe-abukhalifa/iADC/blob/master/iADC.PNG) wiki!
 
 This 10bit-[iADC](https://github.com/moe-abukhalifa/iADC/blob/master/iADC.PNG) project is a part of the master degree I obtained in July/2019, on a span of three semesters.  
 
