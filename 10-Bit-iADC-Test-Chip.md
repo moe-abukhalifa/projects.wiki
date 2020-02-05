@@ -82,3 +82,14 @@ To realize this in VHDL (see code) 4-bit state machine with 9 states is needed. 
 * RC = 8.025 ns. Discharge time equals to 8*RC = 64ns.
 
 **More details about the FSM phases design and structure can be found [here](https://github.com/moe-abukhalifa/iADC/blob/master/Abu_Khalifa_IADC_Presntation(1).pdf).**
+
+### Layout Design
+* Analog Layout
+Once the analogue front end and digital front end are completed and verified. 
+It's time to create the layout design using 350 uM CMOS technology. As seen below in the layout figure, the circuit is designed with consideration to match signal routes, isolate noisy signals away from sensitive nets, and follow the main signal trace. The input is on the right side and output on the left side. 
+
+![Analog Layout](https://raw.githubusercontent.com/moe-abukhalifa/iADC/master/layout.PNG) 
+
+* Control Unit Place & Route 
+
+
