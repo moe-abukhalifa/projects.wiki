@@ -23,4 +23,4 @@ In conjunction with Analog-design and Circuit-design lectures, we divided the pr
 
 To apply the verification plan, a test bench was developed using **Cadence EDA tool/Virtuoso** alongside with the schematic of each individual circuit (Integrator, comparator, switches and current source). 
 
-The test bench was structured to first reset the iADC then apply several reasonable inputs within the specified range and other extreme cases such as MAX input, Zero input, above max input to observe the behaviour and verify that the design achieves the target goal of _10-bit, 40 Mhz frequency, current consumption, INL and DNL. _
+The test bench was structured to first reset the iADC then apply several reasonable inputs within the specified range and other extreme cases such as MAX input, Zero input, above max input to observe the behaviour and verify that the design achieves the target goal of _10-bit, 40 Mhz frequency, current consumption, INL and DNL_.
