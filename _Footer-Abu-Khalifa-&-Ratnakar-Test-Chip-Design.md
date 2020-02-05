@@ -1,1 +1,0 @@
-This project is a mandatory part of FH-Kärnten's master program ISCD.
