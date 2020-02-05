@@ -49,6 +49,21 @@ The test bench was structured to first reset the [iADC](https://github.com/moe-a
 Once the circuit achieves the target, we decided to run **Monte-Carlo simulations** to ensure the stability of the design against the process, supply, and temperature variations.
  
 ## Semester II
-While the second course of lecture on Analog design taught us very important techniques to reduce noise and offset cancellation on the ADC, there was little time to adapt and change the design, therefore, we started designing the digital control unit in order to meet the deadlines and stay on the time plan. 
+While the second course of a lecture on Analog design taught us very important techniques to reduce noise and offset cancellation on the ADC, there was little time to adapt and change the design, therefore, we started designing the digital control unit in order to meet the deadlines and stay on the time plan. 
 
 ### Digital Front End 
+Based on the concept developed last semester, we were able to create an accurate timing diagram as seen below. 
+![Timing Diagram](https://raw.githubusercontent.com/moe-abukhalifa/iADC/master/iadc2.PNG)
+
+* Phase Cap Reset -->     10 Clk Cycle
+* Phase S1 S3 Overlap --> 3 Clk Cycle
+* Phase Integration  -->  1024 Clk Cycle
+* Phase S1 S2 NOV   -->   3 Clk Cycle
+* Phase De-Integ   -->    t1 Clk Cycle
+* Stop De-Integ     -->   1024-t1 Clk Cycle
+* Buffering        -->    8 Clk Cycle
+
+To realize this in VHDL (see code) 4-bit state machine with 9 states is needed. The figure below demonstrates the FSM of the control unit.
+
+![FSM](https://raw.githubusercontent.com/moe-abukhalifa/iADC/master/FSM.PNG)
+ 
