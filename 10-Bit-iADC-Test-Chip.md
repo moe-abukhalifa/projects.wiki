@@ -1,6 +1,6 @@
-# Welcome to the iADC wiki!
+# Welcome to the [iADC](https://github.com/moe-abukhalifa/iADC/blob/master/iADC.PNG)wiki!
 
-This 10bit-iADC project is a part of the master degree I obtained in July/2019, on a span of three semesters.  
+This 10bit-[iADC](https://github.com/moe-abukhalifa/iADC/blob/master/iADC.PNG) project is a part of the master degree I obtained in July/2019, on a span of three semesters.  
 
 ### Introduction to the project
 
@@ -28,7 +28,7 @@ Once the concept is realised the next was to prepare a [verification plan](https
 The plan is based on a timing diagram of the control signals and finite-state machine (FSM) 
  
 ### Analog Design
-In conjunction with Analog-design and Circuit-design lectures, we divided the project tasks of the analogue part of the iADC into two main parts as follows:
+In conjunction with Analog-design and Circuit-design lectures, we divided the project tasks of the analogue part of the [iADC](https://github.com/moe-abukhalifa/iADC/blob/master/iADC.PNG) into two main parts as follows:
 1. Mr Ratnakar tasks:
 * Integrator
 * Switches
@@ -39,7 +39,7 @@ In conjunction with Analog-design and Circuit-design lectures, we divided the pr
 
 To apply the verification plan, a test bench was developed using **Cadence EDA tool/Virtuoso** alongside with the schematic of each individual circuit (Integrator, comparator, switches and current source). 
 
-The test bench was structured to first reset the iADC then apply several reasonable inputs within the specified range and other extreme cases such as MAX input, Zero input, above max input to observe the behaviour and verify that the design achieves the target goal of 
+The test bench was structured to first reset the [iADC](https://github.com/moe-abukhalifa/iADC/blob/master/iADC.PNG) then apply several reasonable inputs within the specified range and other extreme cases such as MAX input, Zero input, above max input to observe the behaviour and verify that the design achieves the target goal of 
 * 10-bit accuracy
 * 40 Mhz frequency 
 * INL and DNL
