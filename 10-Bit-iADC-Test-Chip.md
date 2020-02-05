@@ -47,7 +47,15 @@ The test bench was structured to first reset the [iADC](https://github.com/moe-a
 * INL and DNL
 
 Once the circuit achieves the target, we decided to run **Monte-Carlo simulations** to ensure the stability of the design against the process, supply, and temperature variations.
- 
+
+Comparator
+* Mean Offset 250 uV
+* Sigma value 633 uV
+
+Integrator
+* Gain 188.9 V/V
+* Offset 553.8 uV
+* Vcm variations 99.06 mV
 ## Semester II
 While the second course of a lecture on Analog design taught us very important techniques to reduce noise and offset cancellation on the ADC, there was little time to adapt and change the design, therefore, we started designing the digital control unit in order to meet the deadlines and stay on the time plan. 
 
@@ -66,4 +74,11 @@ Based on the concept developed last semester, we were able to create an accurate
 To realize this in VHDL (see code) 4-bit state machine with 9 states is needed. The figure below demonstrates the FSM of the control unit.
 
 ![FSM](https://raw.githubusercontent.com/moe-abukhalifa/iADC/master/FSM.PNG)
- 
+### Cap Reset Phase:
+* In this phase, the switch S3 is closed and all other switches are opened until the capacitor is discharged. To calculate the phase time, from the equation below 8*RC seconds are required to discharge the capacitor voltage to less than 0.5 LSB.
+*  `Vout = Vcap * exp (-τ/RC)`
+* Worst case switch resistance RS3 = 750Ω.
+* Capacitor value, C = 10.7p F.
+* RC = 8.025 ns. Discharge time equals to 8*RC = 64ns.
+
+**More details about the FSM phases design and structure can be found [here](https://github.com/moe-abukhalifa/iADC/blob/master/Abu_Khalifa_IADC_Presntation(1).pdf).**
