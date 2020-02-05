@@ -1,0 +1,1 @@
+![comparator schematic](https://drive.google.com/file/d/16v4_eBu8lbGhiPOVA55x_IL39iwy_2eS/view?usp=sharing)
