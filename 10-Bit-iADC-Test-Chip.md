@@ -85,6 +85,7 @@ To realize this in VHDL (see code) 4-bit state machine with 9 states is needed. 
 
 ### Layout Design
 * Analog Layout
+
 Once the analogue front end and digital front end are completed and verified. 
 It's time to create the layout design using 350 uM CMOS technology. As seen below in the layout figure, the circuit is designed with consideration to match signal routes, isolate noisy signals away from sensitive nets, and follow the main signal trace. The input is on the right side and output on the left side. 
 
