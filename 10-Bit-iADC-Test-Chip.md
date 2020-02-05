@@ -2,6 +2,8 @@
 
 This 10bit-[iADC](https://github.com/moe-abukhalifa/iADC/blob/master/iADC.PNG) project is a part of the master degree I obtained in July/2019, on a span of three semesters.  
 
+![iADC](https://raw.githubusercontent.com/moe-abukhalifa/iADC/master/iADC.PNG)
+
 ### Introduction to the project
 
 The Integrated System & Circuit Design 'ISCD' Master course's project has a duration of 3 semesters 
