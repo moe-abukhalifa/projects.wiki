@@ -27,7 +27,7 @@ Test chip specification, project tasks and general setup can be found [here](htt
 Once the concept is realised the next was to prepare a [verification plan](https://github.com/moe-abukhalifa/iADC/blob/master/Iadc_verification.pdf) on how to verify the developed circuitries based on the previous specification and requirements.
 The plan is based on a timing diagram of the control signals and finite-state machine (FSM) 
  
-### Analog Design
+### Analog Front End
 In conjunction with Analog-design and Circuit-design lectures, we divided the project tasks of the analogue part of the [iADC](https://github.com/moe-abukhalifa/iADC/blob/master/iADC.PNG) into two main parts as follows:
 1. Mr Ratnakar tasks:
 * Integrator
