@@ -6,8 +6,7 @@
 ***
 
 `Complete Date: 02/2017` <-- `Starting date: 10/2016` `Amman, Jordan`
-> ### [Voltage-Mode Logic Transmitter with 12dB gain with Seralizer](https://github.com/moe-abukhalifa/projects/wiki/Voltage-Mode-Logic-Transmitter-with-12dB-gain
-)
+> ### [Voltage-Mode Logic Transmitter with 12dB gain with Seralizer](https://github.com/moe-abukhalifa/projects/wiki/Voltage-Mode-Logic-Transmitter-with-12dB-gain)
 
 ***
 
