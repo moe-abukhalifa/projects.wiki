@@ -15,7 +15,7 @@
 
 `Complete Date: 11/2016` <-- `Starting date: 7/2016` `Amman, Jordan`
 > ### [Fully Controlled VCO Design](https://github.com/moe-abukhalifa/projects/wiki/Fully-Controlled-Ring-VCO-500Mhz-1Ghz--Integrated-28-nm-CMOS)
-
+**Highlights:** `28nM CMOS Technology` `Analog Design` `High Speed Circuit` `PVT Verification` 
 
 ### Thank you for time and have a nice day.
 
